@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feature Electronic</title>
+
+<style>
+:root {
+  --bg: #0a0f1c;
+  --card: rgba(255,255,255,0.05);
+  --accent: #3b82f6;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #020617, #0a0f1c);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.4);
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 600px;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: var(--accent);
+  padding: 12px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+ul {
+  margin-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: var(--muted);
+}
+
+/* ANIMATION */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.8s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h1 {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div>Feature Electronic</div>
+  <div>
+    <a href="#battery">Battery</a>
+    <a href="#pem">PEM</a>
+    <a href="#methanol">Fuel Cells</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Feature Electronic</h1>
+  <p>
+    A student-led exploration of next-generation clean energy technologies, 
+    focusing on fuel cells, advanced materials, and sustainable innovation.
+  </p>
+  <a class="btn" href="https://forms.cloud.microsoft/e/nPdnzX1paK" target="_blank">
+    Take Survey
+  </a>
+</section>
+
+<!-- BATTERY -->
+<section id="battery" class="fade">
+  <h2 style="color:#60a5fa;">Limitations of Lithium Batteries</h2>
+  <div class="card">
+    <p>
+      Lithium-ion batteries are widely used in electronics and electric vehicles, 
+      but they face critical limitations:
+    </p>
+    <ul>
+      <li>Limited energy density compared to emerging fuel systems</li>
+      <li>Capacity degradation over repeated charge cycles</li>
+      <li>Risk of thermal runaway and safety hazards</li>
+      <li>Environmental concerns from lithium mining and disposal</li>
+      <li>Slow charging compared to instant refueling technologies</li>
+    </ul>
+    <p>
+      These issues motivate the transition toward alternative energy solutions 
+      such as fuel cells.
+    </p>
+  </div>
+</section>
+
+<!-- PEM -->
+<section id="pem" class="fade">
+  <h2 style="color:#4ade80;">Proton Exchange Membrane (PEM)</h2>
+  <div class="card">
+    <p>
+      Proton Exchange Membrane Fuel Cells (PEMFCs) convert chemical energy 
+      directly into electricity with high efficiency and zero harmful emissions.
+    </p>
+
+    <p>
+      Research literature indicates PEM fuel cells can achieve efficiencies 
+      of up to ~60%, producing only water as a byproduct, making them highly 
+      environmentally friendly.
+    </p>
+
+    <p>
+      They operate at relatively low temperatures (&lt;80°C), which allows 
+      fast startup times and makes them suitable for vehicles, portable devices, 
+      and aerospace systems.
+    </p>
+
+    <p><strong>Current research focuses:</strong></p>
+    <ul>
+      <li>Reducing platinum catalyst cost</li>
+      <li>Improving membrane durability</li>
+      <li>Enhancing proton conductivity</li>
+      <li>Scaling production for commercialization</li>
+    </ul>
+
+    <p>
+      PEM technology is widely considered a key component of future hydrogen 
+      and clean energy systems.
+    </p>
+  </div>
+</section>
+
+<!-- METHANOL -->
+<section id="methanol" class="fade">
+  <h2 style="color:#c084fc;">Methanol Fuel Cells</h2>
+  <div class="card">
+    <p>
+      Methanol fuel cells use liquid methanol as a fuel, offering significant 
+      advantages over hydrogen systems due to easier storage and transport.
+    </p>
+
+    <p>
+      Studies show fuel cells can reach 40–60% efficiency, outperforming 
+      traditional combustion engines while reducing emissions.
+    </p>
+
+    <h3>Applications</h3>
+    <ul>
+      <li>Portable electronics and backup energy systems</li>
+      <li>Electric transportation and vehicles</li>
+      <li>Remote and off-grid power supply</li>
+    </ul>
+
+    <h3>Commercial Value</h3>
+    <ul>
+      <li>Lower infrastructure cost than hydrogen fuel</li>
+      <li>Liquid fuel simplifies logistics and storage</li>
+      <li>Growing demand in clean energy markets</li>
+    </ul>
+
+    <h3>Future Prospects</h3>
+    <p>
+      Methanol fuel cells are expected to play a major role in the transition 
+      to sustainable energy, particularly in transportation and distributed 
+      power systems, as technology advances and costs decrease.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Feature Electronic | Student Entrepreneurship Project
+</footer>
+
+<script>
+// Fade-in on scroll
+const faders = document.querySelectorAll(".fade");
+
+const appearOptions = {
+  threshold: 0.2
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add("show");
+    observer.unobserve(entry.target);
+  });
+}, appearOptions);
+
+faders.forEach(fader => {
+  appearOnScroll.observe(fader);
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href"))
+      .scrollIntoView({ behavior: "smooth" });
+  });
+});
+</script>
+
+</body>
+</html>
